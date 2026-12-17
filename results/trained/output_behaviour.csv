@@ -1,0 +1,3 @@
+model,n,identical,near_copy,repeat_loop,pidgin_marker
+gemma-3-1b-pidgin-lora,500,2,14,1,359
+unsloth/gemma-3-1b-it,500,0,15,0,332

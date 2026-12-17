@@ -111,6 +111,41 @@ revisions, file hashes and counts. The BBC set has no stated licence, so it is
 used for research only and no model trained on it is published. Its English
 side appears machine-translated, which is why it is only used as the input.
 
+## First fine-tune: Gemma 3 1B + LoRA
+
+`notebooks/02_train_gemma_lora.ipynb` on a free Colab T4: LoRA (rank 16, all
+linear layers, 13.0M trainable parameters, 1.3% of the model), 8,000 lessons,
+1 epoch, learning rate 2e-4, float32, loss on answers only, seed 13. Training
+took 35 min; validation loss fell from 1.132 (step 150) to 0.966 (step 500).
+Outputs and Colab's scores are in `results/trained/`.
+
+```
+.venv\Scripts\python scripts\score_baseline.py --dir results/trained
+.venv\Scripts\python scripts\output_behaviour.py --dir results/trained
+```
+
+chrF++ on the same 500 WARRI sentences:
+
+| | en→pcm vs BBC | en→pcm vs Wiki | BBC pcm→en | Wiki pcm→en |
+|---|---|---|---|---|
+| Gemma 3 1B before | 47.15 | 33.71 | 64.62 | 45.61 |
+| **Gemma 3 1B + LoRA** | **83.09** | **52.92** | **78.77** | **52.43** |
+| Copy input | 71.38 | 47.23 | 70.50 | 47.60 |
+
+- The fine-tuned model beats the copy baseline on all four tasks, and beats the
+  untrained Qwen3 1.7B (65.79 / 43.92 / 77.35 / 52.90).
+- It returns the English unchanged for 2/500 sentences; 359/500 contain a
+  Pidgin function word (before: 332).
+- Gains are largest against the BBC-style reference, which matches the
+  BBC-news training data.
+- First human check (`human_eval_first10.csv`, the first 10 sentences, one
+  native Pidgin-speaking rater): 7 real Pidgin with the meaning kept, 2
+  understandable but English-like, 1 still English. The misses are long,
+  formal sentences with names and dates. Ten items is a small sample.
+
+The adapter is research-only (trained partly on unlicensed BBC text) and is
+kept out of git in `adapters/`.
+
 ## Caveats
 
 - 500 sentences from two sources; Wikipedia biographies and BBC style.

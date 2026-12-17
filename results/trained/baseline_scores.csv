@@ -1,0 +1,13 @@
+model,task,chrF++,BLEU
+gemma-3-1b-pidgin-lora,en->pcm (vs BBC ref),83.09,67.98
+gemma-3-1b-pidgin-lora,en->pcm (vs Wiki ref),52.92,28.84
+gemma-3-1b-pidgin-lora,BBC pcm->en,78.77,62.24
+gemma-3-1b-pidgin-lora,Wiki pcm->en,52.43,29.84
+unsloth/gemma-3-1b-it,en->pcm (vs BBC ref),47.15,20.16
+unsloth/gemma-3-1b-it,en->pcm (vs Wiki ref),33.71,10.4
+unsloth/gemma-3-1b-it,BBC pcm->en,64.62,42.99
+unsloth/gemma-3-1b-it,Wiki pcm->en,45.61,23.38
+copy input (no translation),en->pcm (vs BBC ref),71.38,46.84
+copy input (no translation),en->pcm (vs Wiki ref),47.23,23.37
+copy input (no translation),BBC pcm->en,70.5,46.82
+copy input (no translation),Wiki pcm->en,47.6,23.36

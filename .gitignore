@@ -6,3 +6,5 @@ checkpoints/
 .idea/
 data/raw/
 data/train/
+adapters/
+*.zip

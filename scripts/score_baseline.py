@@ -9,13 +9,14 @@ Run:  .venv/Scripts/python scripts/score_baseline.py
 
 from __future__ import annotations
 
+import argparse
 import csv
 from pathlib import Path
 
 import sacrebleu
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = ROOT / "results" / "baseline"
+BASE = ROOT / "results" / "baseline"  # default; override with --dir results/trained
 
 
 def score(hyps: list[str], refs: list[str]) -> tuple[float, float]:
@@ -34,6 +35,12 @@ def tasks(en, bbc, wiki, h_en2pcm, h_bbc2en, h_wiki2en):
 
 
 def main() -> None:
+    global BASE
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--dir", default=str(BASE), help="folder with outputs_*.csv")
+    BASE = Path(parser.parse_args().dir)
+    if not BASE.is_absolute():
+        BASE = ROOT / BASE
     files = sorted(BASE.glob("outputs_*.csv"))
     rows, data = [], None
     for path in files:

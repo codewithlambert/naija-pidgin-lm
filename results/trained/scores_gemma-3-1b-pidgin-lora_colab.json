@@ -1,0 +1,31 @@
+{
+  "after": {
+    "en->pcm (vs BBC ref)": 83.09,
+    "en->pcm (vs Wiki ref)": 52.92,
+    "BBC pcm->en": 78.77,
+    "Wiki pcm->en": 52.43
+  },
+  "before": {
+    "en->pcm (vs BBC ref)": 47.15,
+    "en->pcm (vs Wiki ref)": 33.71,
+    "BBC pcm->en": 64.62,
+    "Wiki pcm->en": 45.61
+  },
+  "copy": {
+    "en->pcm (vs BBC ref)": 71.38,
+    "en->pcm (vs Wiki ref)": 47.23,
+    "BBC pcm->en": 70.5,
+    "Wiki pcm->en": 47.6
+  },
+  "identical": 2,
+  "pidgin_marker": 359,
+  "settings": {
+    "model": "unsloth/gemma-3-1b-it",
+    "train_examples": 8000,
+    "epochs": 1,
+    "lr": 0.0002,
+    "lora_rank": 16,
+    "max_length": 256,
+    "seed": 13
+  }
+}

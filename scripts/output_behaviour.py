@@ -14,13 +14,14 @@ Run:  .venv/Scripts/python scripts/output_behaviour.py
 
 from __future__ import annotations
 
+import argparse
 import collections
 import csv
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = ROOT / "results" / "baseline"
+BASE = ROOT / "results" / "baseline"  # default; override with --dir results/trained
 MARKERS = re.compile(r"\b(dey|wey|na|sabi|pipo|pipul|bikos|im|don|una|wetin|dem)\b")
 
 
@@ -34,6 +35,12 @@ def is_loop(s: str) -> bool:
 
 
 def main() -> None:
+    global BASE
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--dir", default=str(BASE), help="folder with outputs_*.csv")
+    BASE = Path(parser.parse_args().dir)
+    if not BASE.is_absolute():
+        BASE = ROOT / BASE
     rows = []
     for path in sorted(BASE.glob("outputs_*.csv")):
         with path.open(encoding="utf-8", newline="") as f:
