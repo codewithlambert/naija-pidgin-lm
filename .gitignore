@@ -4,3 +4,5 @@ __pycache__/
 *.gguf
 checkpoints/
 .idea/
+data/raw/
+data/train/

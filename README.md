@@ -93,6 +93,24 @@ chrF++ (higher is better):
 - So chrF++ against WARRI rewards copying; any trained model must be compared
   with the copy baseline and checked by reading its output.
 
+## Training data (not committed)
+
+```
+.venv\Scripts\python scripts\build_training_data.py   # writes data/train/ (git-ignored)
+```
+
+| Source | Licence | Used as | After cleaning |
+|---|---|---|---|
+| [Tommy0201/pidgin-to-english](https://huggingface.co/datasets/Tommy0201/pidgin-to-english) (BBC Pidgin news) | none stated | English→Pidgin only; 20,000 sampled | 112,896 of 116,331 kept |
+| [coderGit/Eng-PidginBioData](https://huggingface.co/datasets/coderGit/Eng-PidginBioData) (biology, human-translated) | CC-BY-4.0 | both directions | 2,235 of 2,300 kept |
+
+Rows sharing any 8-word run with the WARRI exam are dropped (10 from the BBC
+set), as are copies, duplicates and very short or long rows. 500 held-out
+pairs form `dev.jsonl`. `data/train/manifest.json` records the dataset
+revisions, file hashes and counts. The BBC set has no stated licence, so it is
+used for research only and no model trained on it is published. Its English
+side appears machine-translated, which is why it is only used as the input.
+
 ## Caveats
 
 - 500 sentences from two sources; Wikipedia biographies and BBC style.
