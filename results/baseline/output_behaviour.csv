@@ -1,0 +1,4 @@
+model,n,identical,near_copy,repeat_loop,pidgin_marker
+Qwen/Qwen3-0.6B,500,181,111,97,26
+Qwen/Qwen3-1.7B,500,312,114,21,10
+unsloth/gemma-3-1b-it,500,0,15,0,332

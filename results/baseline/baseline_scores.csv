@@ -1,0 +1,17 @@
+model,task,chrF++,BLEU
+Qwen/Qwen3-0.6B,en->pcm (vs BBC ref),48.04,22.24
+Qwen/Qwen3-0.6B,en->pcm (vs Wiki ref),32.8,12.81
+Qwen/Qwen3-0.6B,BBC pcm->en,72.31,51.34
+Qwen/Qwen3-0.6B,Wiki pcm->en,46.29,22.61
+Qwen/Qwen3-1.7B,en->pcm (vs BBC ref),65.79,38.73
+Qwen/Qwen3-1.7B,en->pcm (vs Wiki ref),43.92,21.41
+Qwen/Qwen3-1.7B,BBC pcm->en,77.35,56.69
+Qwen/Qwen3-1.7B,Wiki pcm->en,52.9,28.67
+unsloth/gemma-3-1b-it,en->pcm (vs BBC ref),47.15,20.16
+unsloth/gemma-3-1b-it,en->pcm (vs Wiki ref),33.71,10.4
+unsloth/gemma-3-1b-it,BBC pcm->en,64.62,42.99
+unsloth/gemma-3-1b-it,Wiki pcm->en,45.61,23.38
+copy input (no translation),en->pcm (vs BBC ref),71.38,46.84
+copy input (no translation),en->pcm (vs Wiki ref),47.23,23.37
+copy input (no translation),BBC pcm->en,70.5,46.82
+copy input (no translation),Wiki pcm->en,47.6,23.36

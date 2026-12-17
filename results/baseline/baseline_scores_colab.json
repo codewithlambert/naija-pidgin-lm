@@ -1,0 +1,77 @@
+{
+  "n_sentences": 500,
+  "results": [
+    {
+      "model": "Qwen/Qwen3-0.6B",
+      "task": "en->pcm (vs BBC ref)",
+      "chrF++": 48.04,
+      "BLEU": 22.24
+    },
+    {
+      "model": "Qwen/Qwen3-0.6B",
+      "task": "en->pcm (vs Wiki ref)",
+      "chrF++": 32.8,
+      "BLEU": 12.81
+    },
+    {
+      "model": "Qwen/Qwen3-0.6B",
+      "task": "BBC pcm->en",
+      "chrF++": 72.31,
+      "BLEU": 51.34
+    },
+    {
+      "model": "Qwen/Qwen3-0.6B",
+      "task": "Wiki pcm->en",
+      "chrF++": 46.29,
+      "BLEU": 22.61
+    },
+    {
+      "model": "Qwen/Qwen3-1.7B",
+      "task": "en->pcm (vs BBC ref)",
+      "chrF++": 65.79,
+      "BLEU": 38.73
+    },
+    {
+      "model": "Qwen/Qwen3-1.7B",
+      "task": "en->pcm (vs Wiki ref)",
+      "chrF++": 43.92,
+      "BLEU": 21.41
+    },
+    {
+      "model": "Qwen/Qwen3-1.7B",
+      "task": "BBC pcm->en",
+      "chrF++": 77.35,
+      "BLEU": 56.69
+    },
+    {
+      "model": "Qwen/Qwen3-1.7B",
+      "task": "Wiki pcm->en",
+      "chrF++": 52.9,
+      "BLEU": 28.67
+    },
+    {
+      "model": "unsloth/gemma-3-1b-it",
+      "task": "en->pcm (vs BBC ref)",
+      "chrF++": 47.15,
+      "BLEU": 20.16
+    },
+    {
+      "model": "unsloth/gemma-3-1b-it",
+      "task": "en->pcm (vs Wiki ref)",
+      "chrF++": 33.71,
+      "BLEU": 10.4
+    },
+    {
+      "model": "unsloth/gemma-3-1b-it",
+      "task": "BBC pcm->en",
+      "chrF++": 64.62,
+      "BLEU": 42.99
+    },
+    {
+      "model": "unsloth/gemma-3-1b-it",
+      "task": "Wiki pcm->en",
+      "chrF++": 45.61,
+      "BLEU": 23.38
+    }
+  ]
+}

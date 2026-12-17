@@ -63,6 +63,36 @@ cd scripts && ..\.venv\Scripts\python expensive_words.py
 - AfriBERTa, trained on Pidgin, has the lowest premium (0.96× BBC, 1.19× Wiki).
   It and AfroXLMR are encoder tokenizers and are reported as a separate group.
 
+## Baseline translation (before any training)
+
+`notebooks/01_baseline_translation.ipynb` runs on a free Colab or Kaggle T4.
+It asks Qwen3 0.6B, Qwen3 1.7B and Gemma 3 1B (instruction-tuned, greedy
+decoding, thinking off) to translate the 500 WARRI sentences both ways.
+The saved outputs are in `results/baseline/outputs_*.csv`; Colab's own scores
+are in `baseline_scores_colab.json`.
+
+```
+.venv\Scripts\python scripts\score_baseline.py     # chrF++/BLEU + copy baseline
+.venv\Scripts\python scripts\output_behaviour.py   # what the models actually wrote
+```
+
+chrF++ (higher is better):
+
+| Model | en→pcm vs BBC | en→pcm vs Wiki | BBC pcm→en | Wiki pcm→en |
+|---|---|---|---|---|
+| Qwen3 0.6B | 48.04 | 32.80 | 72.31 | 46.29 |
+| Qwen3 1.7B | 65.79 | 43.92 | 77.35 | 52.90 |
+| Gemma 3 1B | 47.15 | 33.71 | 64.62 | 45.61 |
+| Copy input (no translation) | **71.38** | **47.23** | 70.50 | 47.60 |
+
+- Returning the input unchanged beats every model at English→Pidgin, because
+  BBC Pidgin shares most characters with English.
+- Qwen3 1.7B, the top scorer, returns the English unchanged for 312/500
+  sentences and uses a common Pidgin function word in only 10. Gemma 3 1B
+  never copies and uses one in 332, but often changes the meaning.
+- So chrF++ against WARRI rewards copying; any trained model must be compared
+  with the copy baseline and checked by reading its output.
+
 ## Caveats
 
 - 500 sentences from two sources; Wikipedia biographies and BBC style.
