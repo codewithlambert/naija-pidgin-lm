@@ -1,0 +1,23 @@
+tokenizer,corpus,premium_raw,premium_normalized,change
+AfriBERTa (trained on Pidgin),bbc,0.956,0.957,0.001
+AfroXLMR,bbc,1.024,1.025,0.001
+BLOOM,bbc,1.025,1.025,0.0
+DeepSeek V3,bbc,1.043,1.042,-0.001
+GPT-4 (cl100k),bbc,1.042,1.041,-0.001
+GPT-4o / o-series (o200k),bbc,1.026,1.025,-0.001
+Gemma 3,bbc,1.022,1.023,0.001
+Llama 3,bbc,1.043,1.041,-0.002
+Mistral Tekken,bbc,1.027,1.026,-0.001
+Phi-3.5 (Llama 2 vocab),bbc,1.035,1.035,0.0
+Qwen 3,bbc,1.041,1.039,-0.002
+AfriBERTa (trained on Pidgin),wiki,1.192,1.191,-0.001
+AfroXLMR,wiki,1.239,1.239,0.0
+BLOOM,wiki,1.27,1.27,0.0
+DeepSeek V3,wiki,1.305,1.307,0.002
+GPT-4 (cl100k),wiki,1.317,1.318,0.001
+GPT-4o / o-series (o200k),wiki,1.247,1.249,0.002
+Gemma 3,wiki,1.237,1.236,-0.001
+Llama 3,wiki,1.306,1.308,0.002
+Mistral Tekken,wiki,1.262,1.264,0.002
+Phi-3.5 (Llama 2 vocab),wiki,1.27,1.27,0.0
+Qwen 3,wiki,1.305,1.306,0.001

@@ -1,0 +1,23 @@
+tokenizer,id,group,corpus,en_words,pcm_words,en_fertility,pcm_fertility,premium,premium_ci_low,premium_ci_high,en_tokens,pcm_tokens
+GPT-4 (cl100k),cl100k_base,LLM,bbc,10685,10767,1.429,1.477,1.041,1.034,1.048,15274,15901
+GPT-4 (cl100k),cl100k_base,LLM,wiki,10685,12185,1.429,1.653,1.318,1.291,1.346,15274,20137
+GPT-4o / o-series (o200k),o200k_base,LLM,bbc,10685,10767,1.391,1.415,1.025,1.019,1.031,14863,15232
+GPT-4o / o-series (o200k),o200k_base,LLM,wiki,10685,12185,1.391,1.524,1.249,1.226,1.272,14863,18565
+Llama 3,unsloth/Llama-3.2-1B,LLM,bbc,10685,10767,1.428,1.475,1.041,1.035,1.048,15255,15883
+Llama 3,unsloth/Llama-3.2-1B,LLM,wiki,10685,12185,1.428,1.638,1.308,1.281,1.335,15255,19955
+Gemma 3,unsloth/gemma-3-1b-it,LLM,bbc,10685,10767,1.441,1.462,1.023,1.017,1.028,15396,15744
+Gemma 3,unsloth/gemma-3-1b-it,LLM,wiki,10685,12185,1.441,1.562,1.236,1.213,1.258,15396,19032
+Qwen 3,Qwen/Qwen3-0.6B,LLM,bbc,10685,10767,1.49,1.537,1.039,1.033,1.046,15921,16548
+Qwen 3,Qwen/Qwen3-0.6B,LLM,wiki,10685,12185,1.49,1.707,1.306,1.28,1.333,15921,20800
+Mistral Tekken,unsloth/Mistral-Nemo-Instruct-2407,LLM,bbc,10685,10767,1.487,1.515,1.026,1.021,1.032,15891,16310
+Mistral Tekken,unsloth/Mistral-Nemo-Instruct-2407,LLM,wiki,10685,12185,1.487,1.649,1.264,1.24,1.288,15891,20090
+DeepSeek V3,deepseek-ai/DeepSeek-V3,LLM,bbc,10685,10767,1.422,1.469,1.042,1.035,1.049,15190,15822
+DeepSeek V3,deepseek-ai/DeepSeek-V3,LLM,wiki,10685,12185,1.422,1.629,1.307,1.279,1.333,15190,19846
+BLOOM,bigscience/bloom-560m,LLM,bbc,10685,10767,1.361,1.385,1.025,1.019,1.031,14544,14909
+BLOOM,bigscience/bloom-560m,LLM,wiki,10685,12185,1.361,1.516,1.27,1.245,1.295,14544,18470
+Phi-3.5 (Llama 2 vocab),microsoft/Phi-3.5-mini-instruct,LLM,bbc,10685,10767,1.633,1.677,1.035,1.029,1.041,17445,18054
+Phi-3.5 (Llama 2 vocab),microsoft/Phi-3.5-mini-instruct,LLM,wiki,10685,12185,1.633,1.818,1.27,1.245,1.294,17445,22148
+AfroXLMR,Davlan/afro-xlmr-base,encoder,bbc,10685,10767,1.436,1.461,1.025,1.018,1.031,15349,15729
+AfroXLMR,Davlan/afro-xlmr-base,encoder,wiki,10685,12185,1.436,1.561,1.239,1.213,1.264,15349,19018
+AfriBERTa (trained on Pidgin),castorini/afriberta_large,encoder,bbc,10685,10767,1.578,1.499,0.957,0.952,0.963,16863,16145
+AfriBERTa (trained on Pidgin),castorini/afriberta_large,encoder,wiki,10685,12185,1.578,1.648,1.191,1.169,1.211,16863,20081

@@ -1,0 +1,23 @@
+tokenizer,group,corpus,premium,word_ratio,per_word_ratio,length_share_of_premium
+GPT-4 (cl100k),LLM,bbc,1.042,1.011,1.031,0.258
+GPT-4 (cl100k),LLM,wiki,1.317,1.135,1.16,0.461
+GPT-4o / o-series (o200k),LLM,bbc,1.026,1.011,1.015,0.414
+GPT-4o / o-series (o200k),LLM,wiki,1.247,1.135,1.099,0.574
+Llama 3,LLM,bbc,1.043,1.011,1.032,0.257
+Llama 3,LLM,wiki,1.306,1.135,1.151,0.474
+Gemma 3,LLM,bbc,1.022,1.011,1.011,0.485
+Gemma 3,LLM,wiki,1.237,1.135,1.089,0.597
+Qwen 3,LLM,bbc,1.041,1.011,1.03,0.269
+Qwen 3,LLM,wiki,1.305,1.135,1.149,0.477
+Mistral Tekken,LLM,bbc,1.027,1.011,1.016,0.404
+Mistral Tekken,LLM,wiki,1.262,1.135,1.112,0.545
+DeepSeek V3,LLM,bbc,1.043,1.011,1.031,0.258
+DeepSeek V3,LLM,wiki,1.305,1.135,1.15,0.476
+BLOOM,LLM,bbc,1.025,1.011,1.014,0.435
+BLOOM,LLM,wiki,1.27,1.135,1.119,0.529
+Phi-3.5 (Llama 2 vocab),LLM,bbc,1.035,1.011,1.024,0.315
+Phi-3.5 (Llama 2 vocab),LLM,wiki,1.27,1.135,1.119,0.531
+AfroXLMR,encoder,bbc,1.024,1.011,1.013,0.455
+AfroXLMR,encoder,wiki,1.239,1.135,1.092,0.591
+AfriBERTa (trained on Pidgin),encoder,bbc,0.956,1.011,0.946,-0.24
+AfriBERTa (trained on Pidgin),encoder,wiki,1.192,1.135,1.05,0.722

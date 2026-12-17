@@ -1,0 +1,61 @@
+corpus,word,tokens,count,pieces
+bbc,adekunle,4,15,Ġade | k | un | le
+bbc,abeokuta,4,11,Ġab | e | ok | uta
+bbc,abubakar,4,6,Ġab | ub | ak | ar
+bbc,akenzua,4,6,Ġa | ken | z | ua
+bbc,adejumoke,4,5,Ġade | j | um | oke
+bbc,yar'adua,4,2,Ġyar | ' | ad | ua
+bbc,umuahia,4,2,Ġum | u | ah | ia
+bbc,umiaghwa,4,2,Ġum | i | agh | wa
+bbc,oruarivie,4,2,Ġor | uar | iv | ie
+bbc,penkelemesi,4,2,Ġpen | ke | lem | esi
+bbc,adegboyega,4,2,Ġa | deg | boy | ega
+bbc,yorubas,4,2,Ġy | or | ub | as
+bbc,d'marion,4,2,Ġd | 'm | ar | ion
+bbc,nigerian,3,55,Ġn | iger | ian
+bbc,abraka,3,33,Ġab | r | aka
+bbc,abimbola,3,22,Ġab | imb | ola
+bbc,ajimobi,3,21,Ġaj | im | obi
+bbc,adeleke,3,20,Ġade | le | ke
+bbc,yoruba,3,17,Ġy | or | uba
+bbc,adunni,3,16,Ġad | un | ni
+bbc,2016,3,14,Ġ | 201 | 6
+bbc,2015,3,11,Ġ | 201 | 5
+bbc,2018,3,11,Ġ | 201 | 8
+bbc,ogunsanya,3,11,Ġog | uns | anya
+bbc,afolayan,3,10,Ġaf | ol | ayan
+bbc,2017,3,9,Ġ | 201 | 7
+bbc,polytechnic,3,9,Ġpoly | techn | ic
+bbc,avwraka,3,9,Ġav | wr | aka
+bbc,obesere,3,8,Ġob | es | ere
+bbc,1982,3,8,Ġ | 198 | 2
+wiki,kpata-kpata,5,11,Ġkp | ata | -k | p | ata
+wiki,naija.na,5,2,Ġn | ai | ja | .n | a
+wiki,naijiria,5,2,Ġn | ai | j | ir | ia
+wiki,2003-04,5,2,Ġ | 200 | 3 | - | 04
+wiki,naijá,4,23,Ġn | ai | j | Ã¡
+wiki,adekunle,4,14,Ġade | k | un | le
+wiki,abeokuta,4,11,Ġab | e | ok | uta
+wiki,pata-pata,4,7,Ġp | ata | -p | ata
+wiki,abubakar,4,6,Ġab | ub | ak | ar
+wiki,akenzua,4,6,Ġa | ken | z | ua
+wiki,stet.na,4,4,Ġst | et | .n | a
+wiki,adejumoke,4,4,Ġade | j | um | oke
+wiki,yunivasiti,4,3,Ġy | un | ivas | iti
+wiki,gofnorship,4,3,Ġgo | fn | or | ship
+wiki,niuzpepa,4,3,Ġni | uz | pe | pa
+wiki,ogbonge,4,3,Ġog | b | ong | e
+wiki,kompitishon,4,2,Ġkom | pit | ish | on
+wiki,lekshora,4,2,Ġle | k | sh | ora
+wiki,yar'adua,4,2,Ġyar | ' | ad | ua
+wiki,umiaghwa,4,2,Ġum | i | agh | wa
+wiki,oruarivie,4,2,Ġor | uar | iv | ie
+wiki,penkelemesi,4,2,Ġpen | ke | lem | esi
+wiki,adegboyega,4,2,Ġa | deg | boy | ega
+wiki,1990.e,4,2,Ġ | 199 | 0 | .e
+wiki,d'marion,4,2,Ġd | 'm | ar | ion
+wiki,naija,3,91,Ġn | ai | ja
+wiki,abraka,3,30,Ġab | r | aka
+wiki,ajimobi,3,20,Ġaj | im | obi
+wiki,yoruba,3,19,Ġy | or | uba
+wiki,abimbola,3,18,Ġab | imb | ola
