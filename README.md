@@ -178,6 +178,12 @@ training data. Result: 13,669 pairs (treebank 8,182, SMOL 3,252, bio 2,235)
 and a 4,001-entry word list from SMOL Gatitos. The combined set is
 CC BY-SA 4.0 because of the treebank; each row keeps its own licence.
 
+`scripts/build_open_wiki.py` adds `data/open/wiki_pcm.jsonl`: Pidgin-only text
+from Naija Wikipedia (CC BY-SA, pinned revision) for language modelling. Editor
+leftovers, English-looking lines, lines under 4 words and any line sharing an
+8-gram with WARRI (whose Wiki test set comes from Naija Wikipedia) are removed:
+1,185 articles, 10,449 lines, 1.6M letters.
+
 ## Caveats
 
 - 500 sentences from two sources; Wikipedia biographies and BBC style.
