@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+table{border-collapse:collapse;margin-top:30px;width:100%;font-size:24px}
+th{color:#9c9c9c;font-weight:600;font-size:18px;text-align:right;padding:0 18px 12px;line-height:1.25}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+td{padding:14px 18px;text-align:right;border-top:1px solid #333;font-variant-numeric:tabular-nums}
+tr.after td{font-weight:700}
+tr.copy td{color:#9c9c9c;font-style:italic}
+.tag{font-size:15px;margin-left:10px;vertical-align:3px}
+</style></head><body>
+<h1>Same training, same data: Gemma and Qwen end up tied.</h1>
+<div class="sub">English → Nigerian Pidgin, 500 test sentences · chrF++ score (higher is better)</div>
+<table>
+<tr><th>Model</th><th>Score vs BBC-style<br>Pidgin</th><th>Score vs phonetic<br>Pidgin</th><th>Answers that just<br>copied the English</th></tr>
+<tr class="copy"><td>Just copy the English</td><td>71.4</td><td>47.2</td><td>500</td></tr>
+<tr><td>Gemma 3 1B, before</td><td>47.2</td><td>33.7</td><td>0</td></tr>
+<tr><td>Qwen3 1.7B, before</td><td>65.8</td><td>43.9</td><td>312</td></tr>
+<tr class="after"><td>Gemma 3 1B, after<span class="pill good tag">✓ TRAINED</span></td><td>83.1</td><td>52.9</td><td>2</td></tr>
+<tr class="after"><td>Qwen3 1.7B, after<span class="pill good tag">✓ TRAINED</span></td><td>83.4</td><td>53.1</td><td>5</td></tr>
+</table>
+<div class="foot"><span>The gap between the two trained models is within chance (paired bootstrap, 95%).</span></div>
+</body></html>

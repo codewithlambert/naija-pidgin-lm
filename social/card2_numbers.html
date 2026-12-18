@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
+.t{background:#242424;border-radius:14px;padding:34px 30px 30px}
+.lab{color:#9c9c9c;font-size:20px;line-height:1.3;min-height:44px}
+.big{font-size:76px;font-weight:700;letter-spacing:-1.5px;margin-top:10px;line-height:1}
+.arrow{color:#9c9c9c;font-size:38px;font-weight:400;margin:0 6px}
+.note{color:#9c9c9c;font-size:18px;margin-top:18px;line-height:1.35}
+</style></head><body>
+<h1>The model that "won" was mostly copying.</h1>
+<div class="sub">Qwen3 1.7B, before vs after LoRA fine-tuning on Nigerian Pidgin (500 test sentences)</div>
+<div class="tiles">
+<div class="t"><div class="lab">Answers that just copied the English</div><div class="big">312<span class="arrow">→</span>5</div><div class="note"><span class="pill good">✓ FIXED</span></div></div>
+<div class="t"><div class="lab">Answers with real Pidgin words (dey, wey, na…)</div><div class="big">10<span class="arrow">→</span>357</div><div class="note"><span class="pill good">✓ LEARNED</span></div></div>
+<div class="t"><div class="lab">Translation score (chrF++), English → Pidgin</div><div class="big">65.8<span class="arrow">→</span>83.4</div><div class="note">Just copying the English scores 71.4,<br>higher than every model before training</div></div>
+</div>
+<div class="foot"><span>After the same training, Gemma 3 1B and Qwen3 1.7B end up statistically tied at writing Pidgin.</span></div>
+</body></html>

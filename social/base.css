@@ -1,0 +1,7 @@
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:675px;background:#191919;color:#efefef;font-family:"Segoe UI",system-ui,sans-serif;padding:44px 56px;display:flex;flex-direction:column}
+h1{font-size:38px;font-weight:700;line-height:1.15;letter-spacing:-.5px}
+.sub{color:#9c9c9c;font-size:19px;margin-top:8px}
+.foot{margin-top:auto;color:#9c9c9c;font-size:18px;display:flex;justify-content:space-between}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:15px;font-weight:700;letter-spacing:.6px;padding:3px 10px;border-radius:999px;color:#fff;white-space:nowrap}
+.bad{background:#dc3c3d}.good{background:#0aac23}
