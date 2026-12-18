@@ -178,11 +178,13 @@ training data with `scripts/build_training_data.py`.
 
 ## Licences
 
-- `data/open/`: CC BY-SA 4.0 overall. Each row keeps its source licence
-  (UD Naija-NSC CC BY-SA 4.0, Google SMOL CC BY 4.0, Eng-PidginBioData
-  CC BY 4.0, Naija Wikipedia CC BY-SA).
-- `data/warri/`: Apache-2.0, from
-  [McGill-NLP/Naija-representation-in-LLMs](https://github.com/McGill-NLP/Naija-representation-in-LLMs).
+- Code (scripts and notebooks): [MIT](LICENSE).
+- Data is not covered by the MIT licence; each dataset keeps its own:
+  - `data/open/`: CC BY-SA 4.0 overall. Each row keeps its source licence
+    (UD Naija-NSC CC BY-SA 4.0, Google SMOL CC BY 4.0, Eng-PidginBioData
+    CC BY 4.0, Naija Wikipedia CC BY-SA).
+  - `data/warri/`: Apache-2.0, from
+    [McGill-NLP/Naija-representation-in-LLMs](https://github.com/McGill-NLP/Naija-representation-in-LLMs).
 
 ## Detailed results
 
