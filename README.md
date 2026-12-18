@@ -146,6 +146,38 @@ chrF++ on the same 500 WARRI sentences:
 The adapter is research-only (trained partly on unlicensed BBC text) and is
 kept out of git in `adapters/`.
 
+## Second fine-tune: Qwen3 1.7B + LoRA
+
+`notebooks/03_train_qwen_lora.ipynb` on a Kaggle T4, with the same lessons, seed
+and settings as Gemma (batch split as 4 × 4 instead of 8 × 2, still 16 lessons
+per step; 17.4M trainable parameters, 1.0% of the model). Training took 54 min;
+validation loss fell from 0.924 (step 150) to 0.789 (step 500), still falling at
+the end. Loss is not comparable across the two models because their tokenizers
+differ.
+
+| | en→pcm vs BBC | en→pcm vs Wiki | BBC pcm→en | Wiki pcm→en | Identical to English | Pidgin marker |
+|---|---|---|---|---|---|---|
+| Qwen3 1.7B before | 65.79 | 43.92 | 77.35 | 52.90 | 312/500 | 10 |
+| **Qwen3 1.7B + LoRA** | **83.42** | **53.07** | **79.29** | **54.68** | 5/500 | 357 |
+| Gemma 3 1B + LoRA | 83.09 | 52.92 | 78.77 | 52.43 | 2/500 | 359 |
+| Copy input | 71.38 | 47.23 | 70.50 | 47.60 | | |
+
+- Before training Qwen led Gemma by 18.6 points on English→Pidgin, mostly by
+  copying the English. After training the two are level.
+- Paired bootstrap (`scripts/compare_models.py`, `compare_*.md`): the only
+  difference that is not luck is Wiki-style Pidgin→English, where Qwen is ahead
+  by 2.25 (95% interval +1.21 to +3.22). The other three gaps include 0.
+
+## Open dataset seed
+
+`scripts/build_open_seed.py` builds `data/open/` from sources that allow
+training and sharing: the UD Naija-NSC treebank (spoken Pidgin with English
+translations, CC BY-SA 4.0), Google SMOL (CC BY 4.0) and Eng-PidginBioData
+(biomedical text, CC BY 4.0). Same cleaning and WARRI 8-gram filter as the
+training data. Result: 13,669 pairs (treebank 8,182, SMOL 3,252, bio 2,235)
+and a 4,001-entry word list from SMOL Gatitos. The combined set is
+CC BY-SA 4.0 because of the treebank; each row keeps its own licence.
+
 ## Caveats
 
 - 500 sentences from two sources; Wikipedia biographies and BBC style.

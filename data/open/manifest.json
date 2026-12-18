@@ -1,0 +1,51 @@
+{
+  "dataset_license": "CC-BY-SA-4.0",
+  "sources": {
+    "treebank": {
+      "repo": "UniversalDependencies/UD_Naija-NSC",
+      "revision": "8877d801f1ad9e5e7eb52f509d83f25d6695c2e1",
+      "license": "CC-BY-SA-4.0"
+    },
+    "smol": {
+      "repo": "google/smol",
+      "revision": "fdaff3a1a019f89fa30a562a85d7c1d3e9150444",
+      "license": "CC-BY-4.0"
+    },
+    "bio": {
+      "repo": "coderGit/Eng-PidginBioData",
+      "license": "CC-BY-4.0"
+    }
+  },
+  "cleaning": {
+    "treebank": {
+      "raw": 9241,
+      "empty_or_length": 840,
+      "copy": 116,
+      "exam_overlap": 0,
+      "duplicate": 103,
+      "kept": 8182
+    },
+    "smol": {
+      "raw": 6732,
+      "empty_or_length": 138,
+      "copy": 86,
+      "exam_overlap": 0,
+      "duplicate": 3256,
+      "kept": 3252
+    },
+    "bio": {
+      "raw": 2300,
+      "empty_or_length": 12,
+      "copy": 28,
+      "exam_overlap": 0,
+      "duplicate": 25,
+      "kept": 2235
+    }
+  },
+  "pairs": 13669,
+  "lexicon_entries": 4001,
+  "files_sha256": {
+    "pairs.jsonl": "c6167b9ec7ff1fddd3a9847ed77dc00b20967ad03e4c3d4dbdb36e27912f9127",
+    "lexicon.jsonl": "e4fd1e47287fed4612db3a5ccfa873f2c7477b6364785df0a9d3243829a2ca7a"
+  }
+}

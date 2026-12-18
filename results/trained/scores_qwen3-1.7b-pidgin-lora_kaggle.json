@@ -1,0 +1,31 @@
+{
+  "after": {
+    "en->pcm (vs BBC ref)": 83.42,
+    "en->pcm (vs Wiki ref)": 53.07,
+    "BBC pcm->en": 79.29,
+    "Wiki pcm->en": 54.68
+  },
+  "before": {
+    "en->pcm (vs BBC ref)": 65.79,
+    "en->pcm (vs Wiki ref)": 43.92,
+    "BBC pcm->en": 77.35,
+    "Wiki pcm->en": 52.9
+  },
+  "copy": {
+    "en->pcm (vs BBC ref)": 71.38,
+    "en->pcm (vs Wiki ref)": 47.23,
+    "BBC pcm->en": 70.5,
+    "Wiki pcm->en": 47.6
+  },
+  "identical": 5,
+  "pidgin_marker": 357,
+  "settings": {
+    "model": "Qwen/Qwen3-1.7B",
+    "train_examples": 8000,
+    "epochs": 1,
+    "lr": 0.0002,
+    "lora_rank": 16,
+    "max_length": 256,
+    "seed": 13
+  }
+}
