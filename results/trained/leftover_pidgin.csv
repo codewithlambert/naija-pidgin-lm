@@ -1,0 +1,5 @@
+model,n,BBC pcm->en leftover,BBC pcm->en unchanged,Wiki pcm->en leftover,Wiki pcm->en unchanged
+Qwen/Qwen3-1.7B,500,15,13,96,39
+gemma-3-1b-pidgin-lora,500,40,10,168,46
+qwen3-1.7b-pidgin-lora,500,33,15,127,26
+unsloth/gemma-3-1b-it,500,8,3,6,1

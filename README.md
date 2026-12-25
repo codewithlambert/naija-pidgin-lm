@@ -10,6 +10,12 @@ anyone can push it further.
 
 Everything here runs on a laptop without a GPU, or on a free Kaggle/Colab T4.
 
+![English to Pidgin chrF++: Gemma 3 1B went from 47.2 to 83.1 and Qwen3 1.7B from 65.8 to 83.4 after LoRA; copying the English scores 71.4](social/results_chart.png)
+
+**Known problem:** going from Pidgin to English, both trained models often leave
+Pidgin words untranslated, and the score hides it. See
+[Known problem: leftover Pidgin](#known-problem-leftover-pidgin).
+
 ## Why it matters
 
 - **For people building for Nigerian users:** chatbots, support agents and
@@ -49,6 +55,27 @@ Scored on the 500-sentence WARRI test set, in both Pidgin spellings.
 After training, the two models are level. The only gap that a paired
 bootstrap shows is not luck is Wiki-style Pidgin→English, where Qwen is ahead
 by 2.25 points.
+
+### Known problem: leftover Pidgin
+
+`scripts/leftover_pidgin.py` counts Pidgin→English outputs that still contain two
+or more common Pidgin words (500 sentences per test):
+
+| Model | BBC-style | Wiki-style |
+|---|---|---|
+| Gemma 3 1B, before | 8 | 6 |
+| Gemma 3 1B + LoRA | 40 | 168 |
+| Qwen3 1.7B, before | 15 | 96 |
+| Qwen3 1.7B + LoRA | 33 | 127 |
+
+So after training, the score went up and the leftovers went up with it. For
+example, Qwen3 1.7B + LoRA gave "Adesua and Banky bon boy pikin" as English. The
+check wrongly flags 5 of the 500 human English references, so small
+differences mean little.
+
+The likely cause, not yet tested: the only Pidgin→English training pairs were
+biology text. The next version should train on `data/open/` in both directions
+and report this count next to chrF++.
 
 ### Tiny GPT results
 
@@ -121,6 +148,7 @@ Score the downloaded outputs on your laptop:
 ```bash
 python scripts/score_baseline.py --dir results/trained     # chrF++ / BLEU + copy baseline
 python scripts/output_behaviour.py --dir results/trained   # copies, Pidgin words used
+python scripts/leftover_pidgin.py --dir results/trained    # Pidgin left in the English output
 python scripts/compare_models.py results/trained/outputs_A.csv results/trained/outputs_B.csv
 ```
 
